@@ -19,10 +19,30 @@
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
 h1,h2,.big{font-family:"Barlow Condensed",Inter,sans-serif;font-weight:700;line-height:1.05;margin:0}
 a{color:inherit}
+html{scroll-padding-top:110px}
 .band{padding:clamp(20px,3vw,40px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body>
 
+<style>
+.nav{position:sticky;top:0;z-index:5;background:#121416;color:#fff;padding:8px max(5vw,16px)}
+.navin{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:8px 18px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;font-weight:600;font-size:15px;white-space:nowrap}
+.brand img{width:36px;height:36px;border-radius:50%;object-fit:cover;border:2px solid #ffd84a}
+.links{display:flex;gap:4px;overflow-x:auto;margin-left:auto;scrollbar-width:none}
+.links a{color:#fff;text-decoration:none;font-size:14.5px;font-weight:600;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;border-radius:6px;white-space:nowrap}
+.links a:hover,.links a:focus-visible{background:#2a2e33}
+.links a.hi{background:#ffd84a;color:#121416}
+@media(max-width:700px){.links{margin-left:0;width:100%;justify-content:space-between}.links a{padding:10px 8px;font-size:14px}.lg{display:none}}
+.hg{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px 28px;align-items:center}
+.pf{text-align:center;font-size:13px;font-weight:600}
+.pf img{display:block;width:150px;height:150px;border-radius:50%;object-fit:cover;border:4px solid #121416;box-shadow:0 6px 18px rgba(0,0,0,.18);margin:0 auto 6px;background:#fff}
+@media(max-width:560px){.hg{grid-template-columns:1fr}.pf{order:-1;display:flex;align-items:center;gap:12px;text-align:left;font-size:13px}.pf img{width:72px;height:72px;border-width:3px;margin:0}}
+</style>
+<nav class="nav" aria-label="Main"><div class="navin">
+<a class="brand" href="#top"><img src="dr-girma.jpg" alt="" width="36" height="36">Dr Girma Study in Italy</a>
+<div class="links"><a href="#q">Finder</a><a href="#packages">Services</a><a href="#books">Books</a><a class="hi" href="#match"><span class="lg">Personal </span>Match</a><a href="#about">About me</a></div>
+</div></nav>
 <style>
 .top{background:var(--y);color:var(--yi)}
 .top h1{font-size:clamp(34px,6vw,52px);text-wrap:balance}
@@ -32,11 +52,12 @@ a{color:inherit}
 .acts a,.acts button{font:inherit;font-size:15px;font-weight:600;min-height:44px;padding:8px 16px;border:2px solid #121416;border-radius:6px;cursor:pointer;display:inline-flex;align-items:center;text-decoration:none;background:#121416;color:#fff}
 .acts .alt{background:transparent;color:#121416}
 </style>
-<header class="band top"><div class="wrap">
+<header class="band top" id="top"><div class="wrap"><div class="hg"><div>
 <h1>Italy Scholarship Finder 2027/28</h1>
 <p>Type your course and see which Italian universities, PhD calls and Erasmus Mundus scholarships are open now, the deadline, application fee, English rule and official link.</p>
 <div class="meta"><span id="upd">Last checked: loading</span><span>Dr Girma Study in Italy Community</span><a href="#service">Services and mentorship</a></div>
 <div class="acts"><a href="https://t.me/ai_gir21" target="_blank" rel="noopener">Join our Telegram channel</a><button type="button" class="alt shr">Share with a friend</button></div>
+</div><div class="pf"><img src="dr-girma.jpg" alt="Dr Girma Tariku" width="150" height="150">Dr Girma Tariku, PhD<br>University of Brescia</div></div>
 </div></header>
 
 <style>
@@ -134,36 +155,6 @@ input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{ou
 .tgb{background:#fff;color:#121416;margin-left:8px}
 .fine{font-size:14px;max-width:75ch;margin:14px 0 0}
 </style>
-
-<style>
-.ab{padding-top:8px}
-.abg{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:18px 26px;align-items:center}
-.abg img{width:100%;max-width:180px;aspect-ratio:1;object-fit:cover;border-radius:10px;border:3px solid var(--ink)}
-.ab h2{font-size:clamp(26px,4vw,34px);margin-bottom:6px}
-.ab p{margin:0 0 6px;max-width:70ch}
-.vs h3{font-family:"Barlow Condensed",Inter,sans-serif;font-size:24px;margin:22px 0 10px}
-.vl{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
-.vc{border:1px solid var(--line);border-left:6px solid var(--ok);border-radius:8px;padding:12px 14px;background:var(--card)}
-.vc b{display:block;font-size:16px}.vc span{font-size:14px;color:var(--mut)}
-.vn{font-size:13.5px;color:var(--mut);margin-top:8px}
-.ab .acts a{background:var(--ink);color:var(--bg);border-color:var(--ink)}.ab .acts a.alt{background:transparent;color:var(--ink)}
-@media(max-width:560px){.abg{grid-template-columns:1fr}.abg img{max-width:140px}}
-</style>
-<section class="band ab" aria-labelledby="abh"><div class="wrap">
-<div class="abg"><img src="dr-girma.jpg" alt="Dr Girma Tariku in Venice, Italy" width="180" height="180" loading="lazy">
-<div><h2 id="abh">About Dr Girma</h2>
-<p>Dr Girma Tariku holds a PhD in Information Engineering from the University of Brescia, Italy, where he now works as a postdoctoral researcher. He studied his master's in Italy too, so he has been through the same applications, Universitaly and visa steps as you.</p>
-<p>Through the Dr Girma Study in Italy Community he helps Ethiopian students find open calls, prepare their documents and get their study visa.</p>
-<div class="acts"><a href="https://t.me/ai_gir21" target="_blank" rel="noopener">Join our Telegram channel</a><a class="alt" href="https://t.me/DrGirmaStudyInItalyPro" target="_blank" rel="noopener">Contact @DrGirmaStudyInItalyPro</a></div>
-</div></div>
-<div class="vs"><h3>Recent student visa approvals</h3>
-<div class="vl">
-<div class="vc"><b>University of Teramo</b><span>Master's degree · Visa approved December 2026</span></div>
-<div class="vc"><b>University of Brescia</b><span>Student visa approved November 2026</span></div>
-<div class="vc"><b>University of Genoa</b><span>PhD · Visa approved 2026</span></div>
-</div>
-<p class="vn">Members of our Premium Group. Names are kept private.</p></div>
-</div></section>
 <section class="band pm" id="match" aria-labelledby="pmh"><div class="wrap"><div class="pmb">
 <div>
 <h2 id="pmh">Not sure which one fits you? Get your Personal Admission Match</h2>
@@ -192,7 +183,7 @@ input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{ou
 <h2>Services and mentorship by Dr Girma</h2>
 <p>Professional support for Ethiopian students applying to Italian universities, from document preparation to the visa file. You submit your own applications; we guide you at every step with accurate, up-to-date information.</p>
 
-<h3>Mentorship packages</h3>
+<h3 id="packages">Mentorship packages</h3>
 <div class="pk">
 <div class="pc top"><h4>P-1 Masters Premium</h4><div class="pr">30,000 <small>birr, paid in advance</small></div>
 <ul><li>Europass CV and motivation letter, prepared and improved</li><li>Support with recommendation letters and review of other university documents</li><li>Advice on universities and programmes that match your degree and experience</li><li>Guidance during your university applications</li><li>Universitaly pre-enrolment guidance until you receive your summary</li><li>Visa preparation: document review, authentication and translation guidance, insurance, visa fee and appointment preparation</li><li>Access to the P-1 Masters Premium group for continuous follow-up</li></ul>
@@ -209,7 +200,7 @@ input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{ou
 <div class="pc"><h4>Europass CV</h4><div class="pr">1,500 <small>birr</small></div><p>Prepared or corrected to Europass standard for your programme.</p></div>
 </div>
 
-<h3>Study in Italy books</h3>
+<h3 id="books">Study in Italy books</h3>
 <div class="pk">
 <div class="pc"><h4>Bachelor's guide</h4><div class="pr">799 <small>birr</small></div><a href="https://drgirma-bachelor.netlify.app/" target="_blank" rel="noopener">View the Bachelor's book</a></div>
 <div class="pc"><h4>Master's guide</h4><div class="pr">1,000 <small>birr</small></div><a href="https://drgirma-master.netlify.app/" target="_blank" rel="noopener">View the Master's book</a></div>
@@ -225,6 +216,37 @@ input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{ou
 <div class="acct"><b>Bank</b><span>Commercial Bank of Ethiopia (CBE)</span><b>Name</b><span>Girma Tariku</span><b>Account</b><span class="n" id="acn">1000141300702</span></div>
 <button class="cp" id="cpy" type="button">Copy account number</button><a class="tgb" href="https://t.me/DrGirmaStudyInItalyPro" target="_blank" rel="noopener">Telegram: @DrGirmaStudyInItalyPro</a>
 <p class="fine">This is the only account for these services: check that the name is Girma Tariku before you pay, and contact only @DrGirmaStudyInItalyPro. We provide consulting and support. Admission, scholarship, Universitaly approval and visa decisions are made by the universities and authorities, so no result can be guaranteed. We never ask for your passwords or bank card details.</p>
+</div></section>
+
+
+<style>
+.ab{padding-top:8px}
+.abg{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:18px 26px;align-items:center}
+.abg img{width:100%;max-width:180px;aspect-ratio:1;object-fit:cover;border-radius:10px;border:3px solid var(--ink)}
+.ab h2{font-size:clamp(26px,4vw,34px);margin-bottom:6px}
+.ab p{margin:0 0 6px;max-width:70ch}
+.vs h3{font-family:"Barlow Condensed",Inter,sans-serif;font-size:24px;margin:22px 0 10px}
+.vl{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.vc{border:1px solid var(--line);border-left:6px solid var(--ok);border-radius:8px;padding:12px 14px;background:var(--card)}
+.vc b{display:block;font-size:16px}.vc span{font-size:14px;color:var(--mut)}
+.vn{font-size:13.5px;color:var(--mut);margin-top:8px}
+.ab .acts a{background:var(--ink);color:var(--bg);border-color:var(--ink)}.ab .acts a.alt{background:transparent;color:var(--ink)}
+@media(max-width:560px){.abg{grid-template-columns:1fr}.abg img{max-width:140px}}
+</style>
+<section class="band ab" id="about" aria-labelledby="abh"><div class="wrap">
+<div class="abg"><img src="dr-girma.jpg" alt="Dr Girma Tariku in Venice, Italy" width="180" height="180" loading="lazy">
+<div><h2 id="abh">About me – Dr Girma Tariku, PhD</h2>
+<p>Dr Girma Tariku holds a PhD in Information Engineering from the University of Brescia, Italy, where he now works as a postdoctoral researcher. He studied his master's in Italy too, so he has been through the same applications, Universitaly and visa steps as you.</p>
+<p>Through the Dr Girma Study in Italy Community he helps Ethiopian students find open calls, prepare their documents and get their study visa.</p>
+<div class="acts"><a href="https://t.me/ai_gir21" target="_blank" rel="noopener">Join our Telegram channel</a><a class="alt" href="https://t.me/DrGirmaStudyInItalyPro" target="_blank" rel="noopener">Contact @DrGirmaStudyInItalyPro</a></div>
+</div></div>
+<div class="vs"><h3>Recent student visa approvals</h3>
+<div class="vl">
+<div class="vc"><b>University of Teramo</b><span>Master's degree · Visa approved December 2026</span></div>
+<div class="vc"><b>University of Brescia</b><span>Master's degree · Visa approved November 2026</span></div>
+<div class="vc"><b>University of Genoa</b><span>PhD · Visa approved 2026</span></div>
+</div>
+<p class="vn">Members of our Premium Group. Names are kept private.</p></div>
 </div></section>
 
 <style>
