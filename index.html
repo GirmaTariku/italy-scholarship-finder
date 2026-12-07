@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Italy Admissions Finder</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: practical, calm, trustworthy - a tool students use every week
+   IDEA: the yellow paper departures timetable on an Italian station wall
+   PICTURE: the live board of open calls, each row a departure with its deadline
+   COLOUR and TYPE: timetable yellow, ink black, signal red for closing soon; Barlow Condensed + Inter
+   LAYOUT: modest title strip, search controls, then the board */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111315);--ink:light-dark(#121416,#eceef0);--mut:light-dark(#5b6168,#9aa1a8);--y:light-dark(#ffd84a,#e8c23a);--yi:#121416;--line:light-dark(#e3e5e8,#2a2e33);--card:light-dark(#fff,#181b1e);--red:light-dark(#c8202f,#ff6b74);--ok:light-dark(#0b6b3a,#5fd394);--soft:light-dark(#fff8d6,#2a2610)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.big{font-family:"Barlow Condensed",Inter,sans-serif;font-weight:700;line-height:1.05;margin:0}
+a{color:inherit}
+.band{padding:clamp(20px,3vw,40px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.top{background:var(--y);color:var(--yi)}
+.top h1{font-size:clamp(34px,6vw,52px);text-wrap:balance}
+.top p{margin:8px 0 0;max-width:64ch}
+.meta{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:14px;font-size:14px;font-weight:500}
+</style>
+<header class="band top"><div class="wrap">
+<h1>Italy admissions finder 2027/28</h1>
+<p>Type your course and see which Italian universities, PhD calls and Erasmus Mundus scholarships are open now, the deadline, application fee, English rule and official link.</p>
+<div class="meta"><span id="upd">Last checked: loading</span><span>Dr Girma Study in Italy Community</span><a href="#service">Services and mentorship</a></div>
+</div></header>
+
+<style>
+.pm{padding-top:20px;padding-bottom:4px}
+.pmb{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:18px 28px;border:3px solid var(--ink);border-radius:10px;padding:18px 20px;background:var(--card);box-shadow:6px 6px 0 var(--y)}
+.pmb h2{font-size:clamp(26px,4vw,34px)}
+.pmb .pr{font-family:"Barlow Condensed",Inter,sans-serif;font-size:34px;font-weight:700;margin:4px 0 6px}
+.pmb .pr small{font-family:Inter,sans-serif;font-size:14px;font-weight:500;color:var(--mut)}
+.pmb ul,.pmb ol{margin:6px 0 0;padding-left:20px;font-size:15px}
+.pmb li{margin:2px 0}
+.pmb h3{margin:0 0 4px;font-size:16px}
+.pacc{margin-top:8px;font-size:15px;line-height:1.6}
+.pacc .n{font-family:"Barlow Condensed",Inter,sans-serif;font-size:24px;font-weight:700;letter-spacing:.02em}
+.pbt{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.pbt button,.pbt a{font:inherit;font-size:15px;font-weight:600;min-height:44px;padding:8px 14px;border:2px solid var(--ink);border-radius:6px;cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
+.pbt button{background:var(--ink);color:var(--bg)}.pbt a{background:var(--y);color:var(--yi);border-color:var(--yi)}
+.pmn{font-size:13.5px;color:var(--mut);margin-top:8px}
+@media(max-width:760px){.pmb{grid-template-columns:1fr}}
+</style>
+<section class="band pm" aria-labelledby="pmh"><div class="wrap"><div class="pmb">
+<div>
+<h2 id="pmh">Not sure which one fits you? Get your Personal Admission Match</h2>
+<div class="pr">500 <small>birr</small></div>
+<p style="margin:0;font-size:15px">Send your CV and we check it against every open call in this list, in Italy and Erasmus Mundus. You receive:</p>
+<ul>
+<li>Your best 3 to 5 universities or scholarships that are open now and fit your degree</li>
+<li>Deadline, application fee and whether your MOI letter is accepted, for each one</li>
+<li>What to fix in your CV before you apply</li>
+<li>Official application links and a simple plan with dates</li>
+</ul>
+</div>
+<div>
+<h3>How to order</h3>
+<ol>
+<li>Pay 500 birr to the CBE account below</li>
+<li>Send the payment screenshot, your CV and your transcript on Telegram to @DrGirmaStudyInItalyPro</li>
+<li>Tell us if you have IELTS or only an MOI letter</li>
+</ol>
+<div class="pacc">Commercial Bank of Ethiopia (CBE)<br>Name: Girma Tariku<br>Account: <span class="n" id="acn2">1000141300702</span></div>
+<div class="pbt"><button type="button" id="cpy2">Copy account number</button><a href="https://t.me/DrGirmaStudyInItalyPro" target="_blank" rel="noopener">Send CV on Telegram</a></div>
+<p class="pmn">Check that the name is Girma Tariku before you pay. We never ask for passwords or bank card details. Admission and scholarship decisions are made by the universities.</p>
+</div>
+</div></div></section>
+
+<style>
+.ctl{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:12px;align-items:end}
+label{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
+input[type=search],select{width:100%;font:inherit;font-size:16px;min-height:48px;padding:10px 12px;border:2px solid var(--ink);border-radius:6px;background:var(--card);color:var(--ink)}
+input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips button,.tg{font:inherit;font-size:14px;min-height:44px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.chips button[aria-pressed=true],.tg[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.row2{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;align-items:center}
+@media(max-width:700px){.ctl{grid-template-columns:1fr 1fr}.ctl>div:first-child{grid-column:1/-1}}
+</style>
+<section class="band" style="padding-bottom:8px"><div class="wrap">
+<div class="ctl">
+<div><label for="q">Your course or field</label><input id="q" type="search" placeholder="for example pharmacy, computer science, economics" autocomplete="off"></div>
+<div><label for="st">Status</label><select id="st"><option value="open">Open now</option><option value="soon">Opening soon</option><option value="openSoon">Open now and soon</option><option value="all">All, including not published</option></select></div>
+<div><label for="lv">Level</label><select id="lv"><option value="">All levels</option><option>Bachelor</option><option>Master</option><option>Single cycle</option><option>PhD</option></select></div>
+<div><label for="wh">Where</label><select id="wh"><option value="">Italy and Erasmus</option><option value="it">Italy only</option><option value="em">Erasmus and abroad</option></select></div>
+</div>
+<div class="chips" id="chips"></div>
+<div class="row2"><button class="tg" id="moi" aria-pressed="false">MOI accepted only</button><span id="count" style="font-size:14px;color:var(--mut)"></span></div>
+</div></section>
+
+<style>
+.board h2{font-size:28px;margin:18px 0 10px}
+.list{display:grid;gap:12px}
+.it{display:grid;grid-template-columns:132px minmax(0,1fr);border:1px solid var(--line);border-radius:8px;background:var(--card);overflow:hidden}
+.dl{background:var(--soft);padding:14px 12px;border-right:1px solid var(--line);text-align:center}
+.dl .big{font-size:30px}.dl small{display:block;font-size:13px;color:var(--mut)}
+.dl.hot .big{color:var(--red)}
+.bd{padding:14px 16px}
+.bd h3{margin:0;font-size:17px;line-height:1.3}
+.bd .u{font-weight:600}.bd .p{color:var(--mut);font-size:15px;margin:2px 0 8px}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:4px 16px;font-size:14px}
+.kv b{font-weight:600}
+.nt{font-size:14px;margin-top:6px;color:var(--mut)}
+.go{display:inline-flex;align-items:center;min-height:44px;margin-top:8px;font-weight:600;font-size:15px;text-underline-offset:3px;overflow-wrap:anywhere}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:4px;margin-left:6px;vertical-align:2px;background:var(--line)}
+.tag.o{background:var(--ok);color:var(--bg)}.tag.s{background:var(--y);color:var(--yi)}
+.empty{padding:24px;border:1px dashed var(--line);border-radius:8px;color:var(--mut)}
+@media(max-width:560px){.it{grid-template-columns:1fr}.dl{border-right:0;border-bottom:1px solid var(--line);display:flex;gap:10px;align-items:baseline;justify-content:flex-start;text-align:left}.dl .big{font-size:24px}}
+</style>
+<main class="band board" style="padding-top:0"><div class="wrap">
+<div id="out"><p class="empty">Loading the latest list...</p></div>
+</div></main>
+
+<style>
+.svc{background:var(--y);color:var(--yi)}
+.svc h2{font-size:clamp(30px,4.5vw,44px);margin-bottom:8px}
+.svc h3{font-family:"Barlow Condensed",Inter,sans-serif;font-size:24px;margin:26px 0 10px}
+.svc>.wrap>p{margin:0 0 10px;max-width:70ch}
+.pk{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.pc{background:#fff;color:#121416;border:2px solid #121416;border-radius:8px;padding:16px 18px;display:flex;flex-direction:column}
+.pc h4{margin:0;font-size:17px;line-height:1.3}
+.pc .pr{font-family:"Barlow Condensed",Inter,sans-serif;font-size:30px;font-weight:700;margin:6px 0;white-space:nowrap}
+.pc .pr small{font-family:Inter,sans-serif;font-size:14px;font-weight:500}
+.pc ul{margin:4px 0 0;padding-left:18px;font-size:14.5px}
+.pc p{margin:4px 0 0;font-size:14.5px}
+.pc.top{border-width:3px;box-shadow:6px 6px 0 #121416}
+.pc a{font-weight:600;margin-top:auto;padding-top:10px;min-height:44px;display:inline-flex;align-items:center}
+.ex{font-size:13.5px;color:#5b6168;margin-top:8px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;counter-reset:s}
+.steps div{background:#fff;color:#121416;border-radius:8px;padding:14px 16px;font-size:15px}
+.steps b{display:block;font-size:16px}
+.acct{display:grid;grid-template-columns:minmax(0,max-content) minmax(0,1fr);gap:6px 18px;background:#fff;color:#121416;border:2px solid #121416;border-radius:8px;padding:16px 18px;max-width:520px;font-size:16px;margin-top:12px}
+.acct b{font-weight:600}.acct .n{font-family:"Barlow Condensed",Inter,sans-serif;font-size:26px;font-weight:700;letter-spacing:.02em;white-space:nowrap}
+.cp,.tgb{font:inherit;font-size:15px;font-weight:600;min-height:44px;padding:8px 16px;margin-top:12px;border:2px solid #121416;border-radius:6px;background:#121416;color:#fff;cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
+.tgb{background:#fff;color:#121416;margin-left:8px}
+.fine{font-size:14px;max-width:75ch;margin:14px 0 0}
+</style>
+<section class="band svc" id="service"><div class="wrap">
+<h2>Services and mentorship by Dr Girma</h2>
+<p>Professional support for Ethiopian students applying to Italian universities, from document preparation to the visa file. You submit your own applications; we guide you at every step with accurate, up-to-date information.</p>
+
+<h3>Mentorship packages</h3>
+<div class="pk">
+<div class="pc top"><h4>P-1 Masters Premium</h4><div class="pr">30,000 <small>birr, paid in advance</small></div>
+<ul><li>Europass CV and motivation letter, prepared and improved</li><li>Support with recommendation letters and review of other university documents</li><li>Advice on universities and programmes that match your degree and experience</li><li>Guidance during your university applications</li><li>Universitaly pre-enrolment guidance until you receive your summary</li><li>Visa preparation: document review, authentication and translation guidance, insurance, visa fee and appointment preparation</li><li>Access to the P-1 Masters Premium group for continuous follow-up</li></ul>
+<p class="ex">Not included: university application fees, document authentication, translation, insurance and visa fees.</p></div>
+<div class="pc top"><h4>PhD Scholarship 1-to-1 Mentorship</h4><div class="pr">5,000 <small>birr</small></div>
+<ul><li>One-hour one-to-one session</li><li>Where and how to find PhD scholarships and fellowships, in Italy and worldwide</li><li>How to write a research proposal, step by step from the basics</li><li>How to find fellowships and direct calls from Italian universities</li><li>PhD-standard CV and motivation letter prepared for your application</li><li>Dr Girma's PhD book included</li></ul></div>
+<div class="pc"><h4>Bachelor 1-to-1 Mentorship</h4><p>Personal guidance for bachelor's applications to Italian universities. Contact us on Telegram for the package details and price.</p></div>
+</div>
+
+<h3>Document preparation</h3>
+<div class="pk">
+<div class="pc"><h4>Personal Admission Match</h4><div class="pr">500 <small>birr</small></div><p>Your CV checked against every open call: your best 3 to 5 options, MOI rules, deadlines and a plan.</p></div>
+<div class="pc"><h4>Motivation letter</h4><div class="pr">2,000 <small>birr</small></div><p>Written for your specific university and programme.</p></div>
+<div class="pc"><h4>Europass CV</h4><div class="pr">1,500 <small>birr</small></div><p>Prepared or corrected to Europass standard for your programme.</p></div>
+</div>
+
+<h3>Study in Italy books</h3>
+<div class="pk">
+<div class="pc"><h4>Bachelor's guide</h4><div class="pr">799 <small>birr</small></div><a href="https://drgirma-bachelor.netlify.app/" target="_blank" rel="noopener">View the Bachelor's book</a></div>
+<div class="pc"><h4>Master's guide</h4><div class="pr">1,000 <small>birr</small></div><a href="https://drgirma-master.netlify.app/" target="_blank" rel="noopener">View the Master's book</a></div>
+<div class="pc"><h4>PhD guide</h4><div class="pr">799 <small>birr</small></div><a href="https://drgirma-phd.netlify.app/" target="_blank" rel="noopener">View the PhD book</a></div>
+</div>
+
+<h3>How to order</h3>
+<div class="steps">
+<div><b>1. Contact us</b>Message @DrGirmaStudyInItalyPro on Telegram and tell us which service you need.</div>
+<div><b>2. Pay</b>Pay the agreed amount to the CBE account below.</div>
+<div><b>3. Send proof</b>Send the payment screenshot on Telegram, with your CV and documents if you ordered a document service.</div>
+</div>
+<div class="acct"><b>Bank</b><span>Commercial Bank of Ethiopia (CBE)</span><b>Name</b><span>Girma Tariku</span><b>Account</b><span class="n" id="acn">1000141300702</span></div>
+<button class="cp" id="cpy" type="button">Copy account number</button><a class="tgb" href="https://t.me/DrGirmaStudyInItalyPro" target="_blank" rel="noopener">Telegram: @DrGirmaStudyInItalyPro</a>
+<p class="fine">This is the only account for these services: check that the name is Girma Tariku before you pay, and contact only @DrGirmaStudyInItalyPro. We provide consulting and support. Admission, scholarship, Universitaly approval and visa decisions are made by the universities and authorities, so no result can be guaranteed. We never ask for your passwords or bank card details.</p>
+</div></section>
+
+<style>
+.foot{border-top:1px solid var(--line);font-size:14px;color:var(--mut)}
+.foot p{max-width:80ch;margin:0 0 8px}
+</style>
+<footer class="band foot"><div class="wrap">
+<p>Always confirm on the official page before applying. Dates marked "expected" or "secondary source" are not yet confirmed by the university.</p>
+<p>Specific programmes appear first. University-wide calls appear under them: they cover many English-taught programmes, so open the link and check that your course is in the list and that your degree is eligible.</p>
+<p>Never share your passwords or bank card numbers with anyone who offers to apply for you.</p>
+</div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const SYN={phd:['phd','doctorate'],doctorate:['phd'],pharmacy:['pharmacy','pharma','pharmaceutical','biotechnology','chemistry'],pharmaceutical:['pharmacy','biotechnology'],biotech:['biotechnology'],nursing:['health','medicine','nursing'],health:['health','medicine','biotechnology'],medicine:['medicine','health'],cs:['computer science'],computer:['computer science','data science','software','artificial intelligence'],it:['computer science','software'],ai:['artificial intelligence','computer science','data science'],data:['data science','computer science','mathematics'],business:['business','management','marketing','economics'],accounting:['business','economics','finance','management'],finance:['finance','economics','business'],economics:['economics','business','finance','management'],management:['management','business','marketing'],marketing:['marketing','management','business'],engineering:['engineering'],civil:['engineering'],mechanical:['engineering'],math:['mathematics','applied mathematics'],maths:['mathematics'],law:['law','international relations'],politics:['political science','international relations','governance'],biology:['biology','biotechnology'],chemistry:['chemistry','pharmacy'],tourism:['tourism','management'],radiology:['health','medicine']};
+const CH=['phd','erasmus mundus','pharmacy','nursing','public health','computer science','data science','engineering','energy','economics','business','international relations','biotechnology','mathematics','medicine'];
+const today=(()=>{const d=new Date();return new Date(d.getFullYear(),d.getMonth(),d.getDate())})();
+const pd=s=>{if(!s)return null;const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)};
+const fmt=s=>pd(s).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});
+let DATA=[],moi=false;
+function status(r){if(!r.pub)return'np';const o=pd(r.o),c=pd(r.c);if(c&&today>c)return'closed';if(o&&today<o)return'soon';if(!o&&!c)return'np';return'open'}
+function terms(q){q=q.toLowerCase().trim();if(!q)return null;const t=new Set([q]);for(const w of [q,...q.split(/\s+/)]){(SYN[w]||[]).forEach(x=>t.add(x));t.add(w)}return[...t].filter(w=>w.length>1)}
+function match(r,t){if(!t)return true;if(r.k==='U')return true;const hay=(r.f.join(' ')+' '+r.p).toLowerCase();return t.some(w=>hay.includes(w))}
+function card(r,s){
+ const c=pd(r.c),o=pd(r.o);let big='',sm='';
+ if(s==='open'){if(c){const d=Math.round((c-today)/864e5);big=d+(d===1?' day':' days');sm='left, closes '+fmt(r.c)}else{big='Open';sm='deadline per programme'}}
+ else if(s==='soon'){big=fmt(r.o).replace(/ \d{4}$/,'');sm=(r.exp?'expected ':'')+'opening'+(c?', closes '+fmt(r.c):'')}
+ else if(s==='closed'){big='Closed';sm=fmt(r.c)}else{big='Not yet';sm='2027/28 not published'}
+ const hot=s==='open'&&c&&(c-today)/864e5<=14;
+ const tg=s==='open'?'<span class="tag o">Open</span>':s==='soon'?'<span class="tag s">'+(r.exp?'Expected':'Soon')+'</span>':'';
+ return `<article class="it"><div class="dl${hot?' hot':''}"><span class="big">${esc(big)}</span><small>${esc(sm)}</small></div><div class="bd">
+ <h3><span class="u">${esc(r.u)}</span>${tg}</h3><div class="p">${esc(r.p)} &middot; ${esc(r.lvl)} &middot; ${esc(r.city)}</div>
+ <div class="kv"><div><b>Fee:</b> ${esc(!r.fee||r.fee==='-'?'-':r.fee==='0'?'Free':r.fee+' euro')}</div><div><b>MOI:</b> ${esc(r.moi)}</div><div><b>English:</b> ${esc(r.eng)}</div>${r.sch?`<div><b>Scholarship:</b> ${esc(r.sch)}</div>`:''}</div>
+ ${r.note?`<div class="nt">${esc(r.note)}</div>`:''}${r.src!=='official'?`<div class="nt">Source note: ${esc(r.src)}</div>`:''}
+ <a class="go" href="${esc(r.link)}" target="_blank" rel="noopener">Official page: ${esc(r.link.replace(/^https?:\/\//,''))}</a></div></article>`}
+function render(){
+ const t=terms($('#q').value),st=$('#st').value,lv=$('#lv').value,wh=$('#wh').value;
+ const ok=s=>st==='all'?true:st==='openSoon'?(s==='open'||s==='soon'):s===st;
+ const rows=DATA.map(r=>({r,s:status(r)})).filter(({r,s})=>ok(s)&&s!=='closed'&&match(r,t)&&(!lv||r.lvl.includes(lv)||(lv!=='PhD'&&(r.lvl.includes('and')||r.lvl==='All')))&&(!moi||/^yes/i.test(r.moi)));
+ const key=({r,s})=>[s==='open'?0:s==='soon'?1:2,(pd(r.c)||pd(r.o)||new Date(2100,0,1)).getTime()];
+ const so=a=>a.sort((x,y)=>{const a1=key(x),b1=key(y);return a1[0]-b1[0]||a1[1]-b1[1]});
+ const it=wh!=='em',em=wh!=='it';
+ const P=it?so(rows.filter(x=>x.r.k==='P')):[],U=it?so(rows.filter(x=>x.r.k==='U')):[],E=em?so(rows.filter(x=>x.r.k==='E')):[];
+ let h='';
+ if(it){
+ if(t)h+=`<h2>Italy: programmes matching "${esc($('#q').value)}"</h2>`+(P.length?`<div class="list">${P.map(x=>card(x.r,x.s)).join('')}</div>`:'<p class="empty">No specific programme in the list yet for this field. Check the university-wide calls below.</p>');
+ else if(P.length)h+=`<h2>Italy: featured programmes</h2><div class="list">${P.map(x=>card(x.r,x.s)).join('')}</div>`;
+ h+=`<h2>Italy: university-wide calls${t?' (check your course is included)':''}</h2>`+(U.length?`<div class="list">${U.map(x=>card(x.r,x.s)).join('')}</div>`:'<p class="empty">Nothing in this status right now.</p>');
+ }
+ if(em)h+=`<h2>Erasmus Mundus and scholarships abroad${t?` matching "${esc($('#q').value)}"`:''}</h2>`+(E.length?`<div class="list">${E.map(x=>card(x.r,x.s)).join('')}</div>`:'<p class="empty">No Erasmus Mundus programme in the list for this field and status yet.</p>');
+ $('#out').innerHTML=h;$('#count').textContent=(P.length+U.length+E.length)+' results';
+}
+$('#chips').innerHTML=CH.map(c=>`<button type="button" aria-pressed="false" data-c="${c}">${c}</button>`).join('');
+$('#chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const on=b.getAttribute('aria-pressed')!=='true';document.querySelectorAll('#chips button').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed',String(on));$('#q').value=on?b.dataset.c:'';render()});
+$('#q').addEventListener('input',()=>{document.querySelectorAll('#chips button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.c===$('#q').value.toLowerCase().trim())));render()});
+$('#st').addEventListener('change',render);$('#lv').addEventListener('change',render);$('#wh').addEventListener('change',render);
+$('#moi').addEventListener('click',()=>{moi=!moi;$('#moi').setAttribute('aria-pressed',String(moi));render()});
+$('#cpy2').addEventListener('click',()=>{navigator.clipboard.writeText($('#acn2').textContent).then(()=>{$('#cpy2').textContent='Copied'},()=>{$('#cpy2').textContent='Select and copy the number above'})});
+$('#cpy').addEventListener('click',()=>{navigator.clipboard.writeText($('#acn').textContent).then(()=>{$('#cpy').textContent='Copied'},()=>{$('#cpy').textContent='Select and copy the number above'})});
+fetch('data.json').then(r=>r.json()).then(j=>{DATA=j.records;$('#upd').textContent='Last checked: '+fmt(j.updated);render()}).catch(()=>{$('#out').innerHTML='<p class="empty">Could not load the list. Please reload the page.</p>'});
+}
+</script>
+</body></html>
