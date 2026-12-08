@@ -1337,15 +1337,15 @@
 "o": "2026-11-01",
 "c": "2026-12-31",
 "fee": "-",
-"moi": "Check (exemptions listed on programme website)",
-"eng": "C1: IELTS 6.5 or TOEFL iBT 88, exemptions possible",
+"moi": "Yes (certificate of two years of full-time study in English from previous university)",
+"eng": "B2 English, or proof of two years of full-time study in English",
 "sch": "Erasmus Mundus: tuition, insurance and 1,400 euro per month (2027 funding to confirm)",
 "link": "https://www.haw-hamburg.de/en/master-medical-technology-healthcare-business/",
-"note": "",
+"note": " Accepted backgrounds include Medical Imaging and Radiation Therapy, Health Sciences, Biomedical Engineering, Clinical Physiology, Audiology.",
 "exp": false,
 "pub": true,
 "src": "HAW Hamburg page and DAAD listing; programme site master-emmah.eu not checked",
-"chk": "2026-12-05"
+"chk": "2026-12-08"
 },
 {
 "k": "E",
@@ -1579,17 +1579,17 @@
 "erasmus mundus"
 ],
 "o": "",
-"c": "",
+"c": "2027-02-19",
 "fee": "-",
 "moi": "Yes (university letter that degree was taught in English)",
 "eng": "B2 / IELTS 6.5 or MOI letter",
-"sch": "Erasmus Mundus: tuition, insurance and 1,400 euro per month (2027 funding to confirm)",
-"link": "https://maiamaster.org",
-"note": "Expected January to February 2027. Strong maths and programming needed.",
-"exp": true,
-"pub": false,
-"src": "dates expected; official site not reachable",
-"chk": "2026-12-05"
+"sch": "Erasmus Mundus scholarship for top-ranked applicants (2027-2029 edition funded)",
+"link": "https://vicorob.udg.edu/maia-master-enters-its-10th-edition/",
+"note": "Applications open for September 2027. Scholarship deadline 19 February 2027; self-funded applications open 1 March 2027. Strong maths and programming needed. Apply at maiamaster.org",
+"exp": false,
+"pub": true,
+"src": "official (University of Girona ViCOROB news); MOI rule from earlier call",
+"chk": "2026-12-08"
 },
 {
 "k": "P",
