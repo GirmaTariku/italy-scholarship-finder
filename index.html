@@ -83,7 +83,7 @@ html{scroll-padding-top:110px}
 .barin p{margin:0;font-size:15px}.barin b{font-weight:600}
 .barin a{font-weight:600;min-height:44px;display:inline-flex;align-items:center;text-underline-offset:3px}
 </style>
-<div class="band bar"><div class="wrap"><div class="barin"><p><b>Not sure which one fits your degree?</b> Personal Admission Match: we check your CV against every open call – 500 birr.</p><a href="#match">See how it works</a></div></div></div>
+<div class="band bar"><div class="wrap"><div class="barin"><p><b>Not sure which one fits your degree?</b> Personal Admission Match: we check your CV against every open call and pick the scholarships that fit your field – 1,500 birr.</p><a href="#match">See how it works</a></div></div></div>
 
 <style>
 .ctl{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:12px;align-items:end}
@@ -158,7 +158,7 @@ input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{ou
 <section class="band pm" id="match" aria-labelledby="pmh"><div class="wrap"><div class="pmb">
 <div>
 <h2 id="pmh">Not sure which one fits you? Get your Personal Admission Match</h2>
-<div class="pr">500 <small>birr</small></div>
+<div class="pr">1,500 <small>birr</small></div>
 <p style="margin:0;font-size:15px">Send your CV and we check it against every open call in this list, in Italy and Erasmus Mundus. You receive:</p>
 <ul>
 <li>Your best 3 to 5 universities or scholarships that are open now and fit your degree</li>
@@ -170,7 +170,7 @@ input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{ou
 <div>
 <h3>How to order</h3>
 <ol>
-<li>Pay 500 birr to the CBE account below</li>
+<li>Pay 1,500 birr to the CBE account below</li>
 <li>Send the payment screenshot, your CV and your transcript on Telegram to @DrGirmaStudyInItalyPro</li>
 <li>Tell us if you have IELTS or only an MOI letter</li>
 </ol>
@@ -185,19 +185,19 @@ input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{ou
 
 <h3 id="packages">Mentorship packages</h3>
 <div class="pk">
-<div class="pc top"><h4>P-1 Masters Premium</h4><div class="pr">30,000 <small>birr, paid in advance</small></div>
+<div class="pc top"><h4>Master's 1-to-1 Mentorship (P-1 Masters Premium)</h4><div class="pr">50,000 <small>birr, paid in advance</small></div>
 <ul><li>Europass CV and motivation letter, prepared and improved</li><li>Support with recommendation letters and review of other university documents</li><li>Advice on universities and programmes that match your degree and experience</li><li>Guidance during your university applications</li><li>Universitaly pre-enrolment guidance until you receive your summary</li><li>Visa preparation: document review, authentication and translation guidance, insurance, visa fee and appointment preparation</li><li>Access to the P-1 Masters Premium group for continuous follow-up</li></ul>
 <p class="ex">Not included: university application fees, document authentication, translation, insurance and visa fees.</p></div>
-<div class="pc top"><h4>PhD Scholarship 1-to-1 Mentorship</h4><div class="pr">5,000 <small>birr</small></div>
-<ul><li>One-hour one-to-one session</li><li>Where and how to find PhD scholarships and fellowships, in Italy and worldwide</li><li>How to write a research proposal, step by step from the basics</li><li>How to find fellowships and direct calls from Italian universities</li><li>PhD-standard CV and motivation letter prepared for your application</li><li>Dr Girma's PhD book included</li></ul></div>
+<div class="pc top"><h4>PhD Scholarship 1-to-1 Mentorship</h4><div class="pr">50,000 <small>birr</small></div>
+<ul><li>One-to-one mentorship with Dr Girma</li><li>Where and how to find PhD scholarships and fellowships, in Italy and worldwide</li><li>How to write a research proposal, step by step from the basics</li><li>Review of your PhD research proposal</li><li>How to find fellowships and direct calls from Italian universities</li><li>PhD-standard CV and motivation letter prepared for your application</li><li>Visa process guidance</li><li>Dr Girma's PhD book included</li></ul></div>
 <div class="pc"><h4>Bachelor 1-to-1 Mentorship</h4><p>Personal guidance for bachelor's applications to Italian universities. Contact us on Telegram for the package details and price.</p></div>
 </div>
 
 <h3>Document preparation</h3>
 <div class="pk">
-<div class="pc"><h4>Personal Admission Match</h4><div class="pr">500 <small>birr</small></div><p>Your CV checked against every open call: your best 3 to 5 options, MOI rules, deadlines and a plan.</p></div>
-<div class="pc"><h4>Motivation letter</h4><div class="pr">2,000 <small>birr</small></div><p>Written for your specific university and programme.</p></div>
-<div class="pc"><h4>Europass CV</h4><div class="pr">1,500 <small>birr</small></div><p>Prepared or corrected to Europass standard for your programme.</p></div>
+<div class="pc"><h4>Personal Admission Match</h4><div class="pr">1,500 <small>birr</small></div><p>We choose the scholarships and programmes related to your field: your best 3 to 5 open options, MOI rules, deadlines and a plan.</p></div>
+<div class="pc"><h4>Motivation letter</h4><div class="pr">4,000 <small>birr</small></div><p>Written for your specific university and programme.</p></div>
+<div class="pc"><h4>Europass CV</h4><div class="pr">3,000 <small>birr</small></div><p>Prepared or corrected to Europass standard for your programme.</p></div>
 </div>
 
 <h3 id="books">Study in Italy books</h3>
@@ -297,7 +297,7 @@ const today=(()=>{const d=new Date();return new Date(d.getFullYear(),d.getMonth(
 const pd=s=>{if(!s)return null;const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)};
 const fmt=s=>pd(s).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});
 let DATA=[],moi=false,nC=0;
-const CTA='<div class="cta"><b>Not sure which one fits your degree?</b> Send your CV and we pick your best 3 to 5 open options, with MOI rules and a plan. <a href="#match">Personal Admission Match – 500 birr</a></div>';
+const CTA='<div class="cta"><b>Not sure which one fits your degree?</b> Send your CV and we pick your best 3 to 5 open options, with MOI rules and a plan. <a href="#match">Personal Admission Match – 1,500 birr</a></div>';
 const cards=a=>a.map(x=>{nC++;return card(x.r,x.s)+(nC===4?CTA:'')}).join('');
 function status(r){if(!r.pub)return'np';const o=pd(r.o),c=pd(r.c);if(c&&today>c)return'closed';if(o&&today<o)return'soon';if(!o&&!c)return'np';return'open'}
 function terms(q){q=q.toLowerCase().trim();if(!q)return null;const t=new Set([q]);for(const w of [q,...q.split(/\s+/)]){(SYN[w]||[]).forEach(x=>t.add(x));t.add(w)}return[...t].filter(w=>w.length>1)}
